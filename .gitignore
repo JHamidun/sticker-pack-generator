@@ -1,0 +1,23 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+
+# Sample outputs
+mascot/
+emotions/
+final/
+*.png
+*.webp
+*.webm
+*.mp4
+*.yuva
+
+# Progress files
+*_progress.txt
+*_done.txt
