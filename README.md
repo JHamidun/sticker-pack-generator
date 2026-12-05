@@ -90,7 +90,7 @@ python -m pip install sam2 torch
        --media-dir final/ --mapping mapping.json
    ```
 
-### Phase B — Анимация (~1ч на 75 стикеров на RTX 4090)
+### Phase B — Анимация (~1ч на 75 стикеров на NVIDIA GPU)
 
 Требования: WSL с собранным Google `webm-tools/alpha_encoder` (см.
 `references/vp9-alpha-encoder-setup.md`), SAM2 checkpoint, NVIDIA GPU.
@@ -121,14 +121,10 @@ python -m pip install sam2 torch
 
 ## Зачем
 
-После создания пака `promptegg` я сохранил пайплайн как Claude Code skill +
-выложил отдельным репо. Чтобы в следующий раз — одна команда вместо ночи
-дебага. Может пригодиться тебе тоже.
-
-Pacis [промптегг](https://t.me/addstickers/promptegg) (static) и
-[промптегга](https://t.me/addstickers/promptegga) (animated) — оба про
-ИИшницу-Сократа, фирменного маскота моего канала
-[@jemal_hamidun](https://t.me/jemal_hamidun) "Готовим ИИшницу".
+Пайплайн оформлен как Claude Code skill, чтобы собирать и обновлять
+стикерпаки одной командой вместо ручной отладки. В качестве живого примера —
+публичные паки [promptegg](https://t.me/addstickers/promptegg) (static) и
+[promptegga](https://t.me/addstickers/promptegga) (animated).
 
 ## License
 

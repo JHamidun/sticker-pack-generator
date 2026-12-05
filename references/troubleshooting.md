@@ -59,11 +59,11 @@
   ```
   + установить `nvidia-cublas-cu12` через pip + `os.add_dll_directory` перед import
 
-### BiRefNet OOM на 32GB Vertex server
-- **Причина**: BiRefNet требует ~40GB VRAM при batch processing
-- **Фикс**: переехать на локальный 96GB ноут с RTX 4090
+### BiRefNet OOM на 32GB CPU-сервере
+- **Причина**: BiRefNet требует ~40GB памяти при batch processing
+- **Фикс**: использовать локальную машину с CUDA GPU (16+ GB VRAM)
 
-### Vertex 3-wide parallel rembg в 30x медленнее single
+### 3-wide parallel rembg на CPU-сервере в 30x медленнее single
 - **Причина**: ONNX thread thrashing на vCPU без isolation
 - **Фикс**: либо `--single-thread` ONNX, либо локальная GPU
 
